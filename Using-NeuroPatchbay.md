@@ -63,3 +63,10 @@ To add a connection between two components, simply click on one of the nodes of 
 >Clicking onto an empty space while the interactive edge is active will delete the interactive edge.
 >[!IMPORTANT]
 >Attempting to make connections that do not follow the rules will either delete the interactive edge or restart the interactive edge from the newly selected node.
+
+## Saving/Loading Patchbays
+Once you are satisfied with the layout of your components and their connections, Patchbays can be stored for future use by selecting 'File>Save Patchbay'. The stored data is a .mat file holding a list of components used in your Patchbay and the provided connections between components.
+
+To load previously created Patchbays, select 'File>Load Patchbay', and select the previously saved Patchbay when prompted.
+>[!IMPORTANT]
+>The stored Patchbay does not store the original positioning of components and attempts to make a best-guess of where to place components relative to the network of connections. Loaded Patchbays often look like a jumbled mess. Currently, the best work-around is to 'spread out' the components well enough and use the 'Cleanup Layout' option found on the context menu when right-clicking an empty portion of the palette.
