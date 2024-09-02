@@ -56,6 +56,8 @@ Left-clicking an empty portion of the palette will deselect all of the selected 
 
 ### Deleting components
 Selected components can be deleted by either right-clicking the component and selecting 'Delete' from the context menu or by hitting the DELETE key on your keyboard
+>[!NOTE]
+>Any edges connected to the component being deleted will also be deleted from the palette.
 
 ### Adding Edges/Connections
 To add a connection between two components, simply click on one of the nodes of the desired component. This will create an interactive edge that moves with your mouse. Clicking on a node in a different component will terminate that edge and create the connection.
