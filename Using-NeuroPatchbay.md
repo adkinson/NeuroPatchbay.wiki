@@ -1,3 +1,6 @@
+# Dependencies
+In it's current iteration, NeuroPatchbay does not require any additional toolboxes outside of the standard MATLAB license.
+
 # Opening the Application
 1. Open an instance of MATLAB and navigate to the folder containing NeuroPatchbay
 2. Right-click on NeuroPatchbay.mlapp and select 'Run', or type 'NeuroPatchbay' into the command window
