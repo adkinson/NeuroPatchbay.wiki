@@ -4,7 +4,7 @@
 
 # Application Parts
 
-![An example of NeuroPatchbay with an example Patchbay layout]()
+![An example of NeuroPatchbay with an example Patchbay layout](https://github.com/adkinson/NeuroPatchbay/blob/main/docs/NeuroPatchbayPaletteExample.png)
 
 ## Panels
 NeuroPatchbay is made of just two primary panels: the Components Panel and the Patchbay Palette.
@@ -25,7 +25,7 @@ Two rules are followed when connecting components:
 ## Adding Components to the Palette
 To add new components to the palette, navigate through the various items found in the components panel. Once the desired component is found, double-click on that item. An instance of that component will be added to the palette as an icon with a instance name.
 
-![Adding a component]()
+![Adding a component](https://github.com/adkinson/NeuroPatchbay/blob/main/docs/AddingComponents.gif)
 
 ## Palette Controls
 ### Viewing components
