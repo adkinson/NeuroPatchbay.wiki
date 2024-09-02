@@ -40,7 +40,7 @@ Right-clicking into empty space on the palette reveals a context menu with some 
 2. View All Objects: The palette repositions and adjusts zoom level so that all components are fitted into the palette
 3. Cleanup Layout: Based on the components on the palette and how they are all connected, the application makes a best-guess of where each component should be repositioned
 >[!NOTE]
->Cleanup Layout is a work in progress. If you're having trouble with this command, try spreading out your components further apart and rerunning this option.
+>Cleanup Layout is a work in progress. If you're having trouble with this command, try moving your components further apart and rerunning this option.
 
 ### Moving components
 To move a component, left-click on the given icon and drag to the desired location.
