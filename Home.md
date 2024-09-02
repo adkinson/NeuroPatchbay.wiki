@@ -4,5 +4,5 @@ NeuroPatchbay was designed as a way to lay out the various components that make 
 
 Note that this application is currently in the prototyping phase, so many of the functionalities are imperfect or incomplete.
 
-1. [Using NeuroPatchbay]
+1. [Using NeuroPatchbay](https://github.com/adkinson/NeuroPatchbay/wiki/Using-NeuroPatchbay)
 2. [Adding New Components]
